@@ -9,16 +9,16 @@ function ensureStyle() {
   style.textContent = `
     .arq-wrap { padding-bottom: 1rem; }
     .arq-diagrama { width: 100%; height: auto; display: block; max-width: 1020px; }
-    .arq-caja { fill: #ffffff; stroke: #1f3a5f; stroke-width: 2.5; }
-    .arq-caja-curso { fill: #fff7ed; stroke: #9a3412; stroke-width: 2; }
-    .arq-titulo { font-size: 22px; font-weight: 700; fill: #1f3a5f; }
-    .arq-titulo-curso { font-size: 19px; font-weight: 700; fill: #7c2d12; }
+    .arq-caja { fill: #ffffff; stroke: #13273f; stroke-width: 2.5; }
+    .arq-caja-curso { fill: #ffedea; stroke: #4e0000; stroke-width: 2; }
+    .arq-titulo { font-size: 22px; font-weight: 700; fill: #13273f; }
+    .arq-titulo-curso { font-size: 19px; font-weight: 700; fill: #4e0000; }
     .arq-sub { font-size: 16px; fill: #334155; }
     .arq-rotulo { font-size: 16px; font-style: italic; fill: #334155; }
     .arq-nota { font-size: 14px; font-style: italic; fill: #334155; }
-    .arq-flecha { stroke: #1f3a5f; stroke-width: 2.5; fill: none; }
-    .arq-punteada { stroke: #9a3412; stroke-width: 2; stroke-dasharray: 6 6; fill: none; }
-    .arq-cabeza { fill: #1f3a5f; }
+    .arq-flecha { stroke: #13273f; stroke-width: 2.5; fill: none; }
+    .arq-punteada { stroke: #4e0000; stroke-width: 2; stroke-dasharray: 6 6; fill: none; }
+    .arq-cabeza { fill: #13273f; }
   `;
   document.head.appendChild(style);
 }

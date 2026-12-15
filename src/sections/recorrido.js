@@ -9,7 +9,7 @@ const CSS = `
 .recorrido-acciones { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0 0 0.75rem; }
 .recorrido-nota { margin: 0 0 0.75rem; }
 .recorrido-captura { margin: 0; }
-.recorrido-captura img { display: block; max-width: 100%; height: auto; border: 1px solid #d0d7e2; border-radius: 6px; }
+.recorrido-captura img { display: block; max-width: 100%; height: auto; border: 1px solid #d8c8b8; border-radius: 6px; }
 .recorrido-captura figcaption { font-size: 0.9rem; margin-top: 0.4rem; }
 .recorrido-evidencias { margin-top: 2rem; }
 .recorrido-evidencias .recorrido-captura { margin-bottom: 1.5rem; }

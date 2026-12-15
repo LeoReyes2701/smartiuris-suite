@@ -2,15 +2,17 @@
    Tema claro, azul/gris sobrio. Pensado para portátil y proyector. */
 
 :root {
-  --azul: #1e4e8c;
-  --azul-oscuro: #163a68;
-  --azul-claro: #e8f0fa;
-  --gris-900: #1f2933;
+  --azul: #13273f;
+  --azul-oscuro: #13273f;
+  --azul-claro: #ebf1ff;
+  --gris-900: #1e1e1e;
   --gris-700: #3e4c59;
   --gris-500: #6b7785;
-  --gris-300: #cbd2d9;
-  --gris-100: #f2f4f7;
+  --gris-300: #d8c8b8;
+  --gris-100: #f7efe7;
   --blanco: #ffffff;
+  --granate: #4e0000;
+  --rojo-claro: #ffedea;
   --verde: #2e7d4f;
   --verde-claro: #e6f4ec;
   --ambar: #8a5a00;
@@ -45,7 +47,7 @@ body {
 h1,
 h2,
 h3 {
-  color: var(--azul-oscuro);
+  color: var(--granate);
   line-height: 1.25;
   margin: 0 0 0.5em;
 }
@@ -55,7 +57,7 @@ p {
 }
 
 a {
-  color: var(--azul);
+  color: var(--granate);
 }
 
 img {
@@ -172,10 +174,10 @@ main#app > section:last-of-type {
 .section-title {
   font-size: 2.1rem;
   font-weight: 700;
-  color: var(--azul-oscuro);
+  color: var(--granate);
   margin: 0 0 0.4em;
   padding-bottom: 0.3em;
-  border-bottom: 4px solid var(--azul);
+  border-bottom: 4px solid var(--granate);
   display: inline-block;
 }
 
@@ -237,7 +239,7 @@ main#app > section:last-of-type {
 }
 
 .btn-primary:hover:not([disabled]) {
-  background: var(--azul-oscuro);
+  background: #1f3d63;
   box-shadow: var(--sombra);
 }
 
@@ -349,8 +351,8 @@ main#app > section:last-of-type {
 .note {
   margin: 24px 0;
   padding: 16px 20px;
-  border-left: 5px solid var(--azul);
-  background: var(--azul-claro);
+  border-left: 5px solid var(--granate);
+  background: var(--rojo-claro);
   color: var(--gris-900);
   border-radius: 0 var(--radio) var(--radio) 0;
 }
@@ -534,4 +536,10 @@ body.presentacion .footer {
   * {
     transition: none !important;
   }
+}
+
+.brand img {
+  display: block;
+  height: 48px;
+  width: auto;
 }
