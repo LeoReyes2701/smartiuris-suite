@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Secretos y variables de entorno
+.env
+.env.*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Salida del workflow de GitHub Pages
+_site/
